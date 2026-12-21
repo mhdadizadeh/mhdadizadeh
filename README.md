@@ -14,7 +14,7 @@ I'm currently exploring the role of semantic data architectures and knowledge re
 - [spark-stream-tracer](https://github.com/mhdadizadeh/spark-stream-tracer) — Trace Kafka offsets and Parquet file commits by Spark Structured Streaming micro-batch.
 - [odi-api](https://github.com/mhdadizadeh/odi-api) — Explore Oracle Data Integrator metadata through a read-only API, web interface, and MCP server.
 
-## Open Source Contributions
+# Open Source Contributions
 
 **NVIDIA Auto Ontology**
 
